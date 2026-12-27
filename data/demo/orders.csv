@@ -1,0 +1,15 @@
+order_id,customer_id,order_status,order_purchase_timestamp
+O001,C001,delivered,2023-01-05
+O002,C002,delivered,2023-01-18
+O003,C001,delivered,2023-02-10
+O004,C003,delivered,2023-02-22
+O005,C004,delivered,2023-03-03
+O006,C002,delivered,2023-03-17
+O007,C005,delivered,2023-03-25
+O008,C001,delivered,2023-04-12
+O009,C006,delivered,2023-04-20
+O010,C003,canceled,2023-04-25
+O011,C004,delivered,2023-05-02
+O012,C002,delivered,2023-05-14
+O013,C005,delivered,2023-05-20
+O014,C001,delivered,2023-06-08

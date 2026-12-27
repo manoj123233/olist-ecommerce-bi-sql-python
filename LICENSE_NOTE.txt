@@ -1,0 +1,2 @@
+Project code: MIT-style reuse permitted by author unless otherwise stated.
+Olist source data is separately licensed CC BY-NC-SA 4.0; see the Kaggle dataset page. Demo CSVs are synthetic and created for this project.

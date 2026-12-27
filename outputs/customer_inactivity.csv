@@ -1,0 +1,7 @@
+customer_unique_id,last_purchase,days_inactive,churn_proxy_90d
+U001,2023-06-08,0,False
+U002,2023-05-14,25,False
+U003,2023-02-22,106,True
+U004,2023-05-02,37,False
+U005,2023-05-20,19,False
+U006,2023-04-20,49,False
